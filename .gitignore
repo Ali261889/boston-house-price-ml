@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local data
+data/
+
+# Virtual env (tomorrow you will create it)
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+best_model.pkl
